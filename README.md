@@ -64,6 +64,23 @@ A curated collection of **Hermes Agent skills** for AI-assisted development, ima
 
 ---
 
+### 🐦 [`hermes-tweet-x-automation`](hermes-tweet-x-automation/)
+**Hermes Tweet X/Twitter automation** — Search tweets, read replies, look up users, monitor trends, and run approval-gated social media actions through Xquik.
+
+**Use when:**
+- Searching tweets or Twitter/X for products, topics, and competitors
+- Reading tweet replies, threads, followers, and user activity
+- Monitoring keywords, trends, and launch feedback
+- Drafting posts and replies before publishing
+- Posting tweets, replies, DMs, likes, retweets, and follows with explicit approval
+
+**Tools covered:**
+- `tweet_explore` — Search the Hermes Tweet endpoint catalog
+- `tweet_read` — Read catalog-listed X/Twitter data
+- `tweet_action` — Run write-like actions only when enabled and approved
+
+---
+
 ## 🚀 Installation
 
 ### Option 1: Clone to Hermes Skills Directory
@@ -80,6 +97,7 @@ git clone https://github.com/hrabanazviking/hermes-skills-open.git
 cp -r hermes-skills-open/unreal-engine-dev ~/.hermes/skills/software-development/
 cp -r hermes-skills-open/grok-ai ~/.hermes/skills/mlops/
 cp -r hermes-skills-open/flux-image-gen ~/.hermes/skills/creative/
+cp -r hermes-skills-open/hermes-tweet-x-automation ~/.hermes/skills/integrations/
 ```
 
 ### Option 3: Symlink (Development)
@@ -88,6 +106,7 @@ cp -r hermes-skills-open/flux-image-gen ~/.hermes/skills/creative/
 ln -s ~/hermes-skills-open/unreal-engine-dev ~/.hermes/skills/software-development/
 ln -s ~/hermes-skills-open/grok-ai ~/.hermes/skills/mlops/
 ln -s ~/hermes-skills-open/flux-image-gen ~/.hermes/skills/creative/
+ln -s ~/hermes-skills-open/hermes-tweet-x-automation ~/.hermes/skills/integrations/
 ```
 
 ---
@@ -102,6 +121,8 @@ Once installed, use skills in Hermes conversations:
 @grok-ai Write a Python script using Grok-Code-Fast
 
 @flux-image-gen Generate a Norse warrior portrait with Flux
+
+@hermes-tweet-x-automation Search tweets about Hermes Agent plugins
 ```
 
 Or load skills programmatically:
